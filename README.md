@@ -94,8 +94,8 @@ npm run package:deploy
 
 Vercel에서 이 `portfolio` 폴더를 프로젝트 루트로 지정하면 됩니다. `vercel.json`은 `out/` 정적 결과물을 배포하도록 설정되어 있습니다.
 
-### GitHub Pages
+### GitHub Actions 빌드 확인
 
-`.github/workflows/pages.yml` 파일을 포함했습니다. 저장소 루트가 `portfolio` 폴더가 아니라면 Actions의 working directory를 `portfolio`로 조정하세요.
+`.github/workflows/pages.yml`은 `main`에 푸시할 때 `npm run build`가 성공하는지만 확인합니다. GitHub Pages로 배포하지 않습니다.
 
 민감정보, 고객사명, 내부 URL, DB/API Key는 포함하지 않았습니다.
