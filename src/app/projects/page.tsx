@@ -47,7 +47,7 @@ export default function ProjectsPage() {
           <h1>Projects</h1>
           <p>프로젝트별 담당 범위와 사용 기술을 정리했습니다.</p>
         </header>
-        <section className={styles.section} aria-labelledby="selected-work-title">
+        <section className={`${styles.section} ${styles.selectedSection}`} aria-labelledby="selected-work-title">
           <h2 id="selected-work-title">Selected Work</h2>
           <ul className={styles.selectedList}>
             {selected.map((project) => (

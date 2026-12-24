@@ -27,6 +27,7 @@
 - 기존 기술 스택을 임의로 변경하지 마라.
 - 기존 Ajax 사용 영역에 fetch를 새로 도입하지 마라.
 - 기존 프로젝트 패턴과 동일한 구현 방식을 우선 사용해라.
+- git에 push 할때는 commit message를 한국어로 작성하라.
 
 ## Code Modification
 

@@ -27,13 +27,13 @@ Mini MES를 최우선 대표 프로젝트로 소개합니다. Side Project / Ind
 - Home과 Project는 같은 Problem Solving을 조회해 `/problem-solving/[slug]/`로 연결합니다. 본문을 복제하지 않습니다.
 - 부동산 Demo는 기존 경로를 유지합니다. CMS 공개 재구현은 로컬 검증 기록만 확인됐고 배포 주소가 없어 Live Demo 링크를 추가하지 않았습니다.
 
-회사별 경력 기록과 Project 수행 기간을 구분합니다. 서버 이전 작업은 기존 경력 기록을 상세로 연결하되 수행 기간이 확인되지 않아 기간을 표시하지 않습니다. Data Platform의 `/predict` 연계·외부 주문 수집은 이번에 읽은 Portfolio 자료에서 구체 근거를 확인하지 못해 담당 기능으로 추가하지 않았습니다. 모델 학습이나 QueryDSL 대표 사례를 추정해서 만들지 않습니다.
+회사별 경력 기록과 Project 수행 기간을 구분합니다. 서버 이전 작업은 기존 경력 기록을 상세로 연결하되 수행 기간이 확인되지 않아 기간을 표시하지 않습니다. Data Platform은 커밋 기록에서 본인 작성을 확인한 제휴사 데이터 수집·인증·표준화와 제공 동의 API를 담당 범위로 소개합니다(2026-12-24). 동료가 개발한 상품·장바구니 API는 담당 기능에서 제외했습니다. 모델 학습이나 QueryDSL 대표 사례를 추정해서 만들지 않습니다.
 
 ### 구조 정리 및 검증 — 2026-10-19
 
 - 유지: Home Hero·Editorial CSS·부동산 Demo 경로와 기능·Career 회사 단위 History.
 - 재구성: CMS·Data Platform의 Project 소개를 업무 범위 중심으로 변경. 서버 이전은 기존 경력 기록을 Project 상세로 연결.
-- 이동: 변경 행·마스킹 검사, 최신 상태 개선, 구매 조건 중복 판별, PNU 선택 상태 판단을 독립 Problem Solving으로 연결.
+- 이동: 변경 행·마스킹 검사, 최신 상태 개선, PNU 선택 상태 판단을 독립 Problem Solving으로 연결.
 - 제거: 같은 사례를 여러 Project/상세/Home 데이터에 중복 보관하던 사용되지 않는 caseStudy·troubleshooting 표현과 Home의 단순 AI 도구 나열.
 - Architecture Review: `architecture-review` 지침으로 데이터 소유권·역참조·직접 소비자·중복 본문을 검토했다. Project와 Problem Solving은 서로 다른 콘텐츠 소유자이며, 둘 사이의 `projectSlug` 관계만 한 곳에서 관리한다. 짧은 Home 소개와 기능 설명의 반복은 서로 다른 독자를 위한 요약이므로 본문 중복과 구분했다.
 - 서버 이전은 업무 범위만으로 기술적 Decision을 추정하지 않고 대표 Problem Solving에서 제외했다. 원본 시스템의 실제 담당 범위·성과를 새로 추정하지 않았다.

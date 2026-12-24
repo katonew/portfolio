@@ -13,7 +13,7 @@ export const resumeSkillUsages: SkillUsage[] = [
   },
   {
     technologies: ["Spring Boot", "JPA"],
-    description: "데이터 상품·장바구니 API 및 조회 처리",
+    description: "제휴사 데이터 수집·제공 동의 API 개발",
     source: { kind: "project", slug: "data-market-platform" }
   },
   {
@@ -58,7 +58,7 @@ export const resumeSkillUsages: SkillUsage[] = [
   },
   {
     technologies: ["Vue"],
-    description: "상품 상세 화면과 장바구니 상태 연동",
+    description: "제휴사 연계 회원가입 화면과 로그인 확인 처리",
     source: { kind: "project", slug: "data-market-platform" }
   },
   {

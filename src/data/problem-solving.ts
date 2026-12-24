@@ -181,32 +181,25 @@ export const problemSolvingCases: ProblemSolving[] = [
     }
   },
   {
-    slug: "cart-purchase-options",
-    projectSlug: "data-market-platform",
-    keyword: "DATA / CART",
-    title: "구매 조건 조합을 기준으로 장바구니 중복 판별",
-    summary: "같은 상품의 다른 데이터 유형·옵션을 구분하기 위해 실제 구매 조건을 서버 중복 판단에 사용했습니다.",
-    problem: "상품 ID만으로 장바구니 중복 여부를 판단하면 같은 상품에서 서로 다른 데이터 유형이나 옵션을 선택한 경우에도 동일한 구매 항목으로 처리될 수 있었습니다.",
-    decision: "구매자 유형·사용자 ID·데이터·옵션 조합을 함께 고려하고, 화면 상태가 아닌 서버에서 받은 구매 조건을 기준으로 중복 여부를 판별했습니다.",
+    slug: "payco-conversion-compensation",
+    projectSlug: "worker-point-admin-api",
+    keyword: "POINT / PAYCO",
+    title: "PAYCO 적립 후 내부 저장 실패를 적립 취소로 처리",
+    summary: "외부 적립은 성공했지만 내부 저장이 실패한 경우, 적립을 취소하고 취소까지 실패하면 담당자에게 알리도록 처리했습니다.",
+    problem: "포인트 전환은 PAYCO 적립과 내부 DB 저장을 차례로 거칩니다. 적립이 성공한 뒤 내부 저장이 실패하면 PAYCO에는 포인트가 쌓이고 내부 거래는 남지 않아 양쪽 기록이 어긋날 수 있었습니다.",
+    decision: "외부 API와 내부 DB는 하나의 트랜잭션으로 묶을 수 없으므로, 내부 저장이 실패하면 원거래 정보로 PAYCO 적립 취소를 요청하도록 했습니다. 취소까지 실패하면 담당자가 확인할 수 있게 메일을 보냈습니다.",
     implementation: [
-      "로그인 여부와 필수 선택값을 확인한 후 데이터 유형과 옵션 조합을 포함해 요청 데이터를 구성했습니다.",
-      "Service에서 구매자 유형·사용자 ID·데이터·옵션 조합을 기준으로 기존 장바구니 항목과 비교했습니다.",
-      "신규 등록 성공 후 서버의 장바구니 데이터를 다시 조회해 화면 상태를 갱신하도록 구성했습니다."
+      "전환 요청 전에 회원의 보유 포인트를 조회해 전환할 포인트보다 적으면 요청을 막았습니다.",
+      "내부 저장에서 예외가 발생하면 원거래 번호와 승인 정보를 담아 PAYCO 적립 취소 API를 호출했습니다.",
+      "취소가 거절되거나 호출에 실패하면 거래 번호, 전환 포인트, 승인 일시, 잔여 포인트를 담당자에게 메일로 보냈습니다."
     ],
-    flow: [
-      "Vue 선택값",
-      "Controller",
-      "Service 중복 판별",
-      "중복: HTTP 409",
-      "신규: 저장 후 Vue 재조회"
-    ],
-    result: "서버에서 구매 조건 조합을 기준으로 중복 요청과 신규 등록 요청을 구분했습니다.",
+    flow: ["보유 포인트 확인", "PAYCO 적립", "내부 저장 실패", "적립 취소 요청", "취소 실패 시 메일"],
+    result: "내부 저장 실패를 적립 취소로 되돌리고, 자동으로 되돌리지 못한 거래는 담당자가 확인할 수 있는 처리 경로를 만들었습니다.",
     verification: [
-      "로그인·필수값 검증 후 데이터 유형과 선택 옵션이 API 요청에 포함되는 흐름을 확인했습니다.",
-      "동일 구매 조건의 중복 판별과 HTTP 409 CONFLICT 응답 처리를 확인했습니다.",
-      "신규 등록 성공 시 Vue에서 서버 기준 장바구니 상태를 다시 조회하는 흐름을 확인했습니다.",
-      "기존 자료의 코드 확인 범위입니다. 이번 작업에서 원본 실행·운영 결과·성능을 검증하지 않았습니다."
-    ]
+      "적립 성공 후 내부 저장 예외, 취소 성공, 취소 거절, 취소 호출 실패로 나뉘는 코드 경로를 정적으로 확인했습니다.",
+      "이번 작업에서 실제 PAYCO 호출이나 운영 결과를 검증하지는 않았습니다."
+    ],
+    limitations: ["적립 취소까지 실패한 거래는 자동으로 복구되지 않아 담당자의 확인이 필요합니다."]
   },
   {
     slug: "parcel-selection-state",
@@ -253,4 +246,4 @@ export const problemSolvingCases: ProblemSolving[] = [
   }
 ];
 
-export const selectedProblemSolvingSlugs = ["mes-material-idempotency", "mes-work-order-lock", "mes-lot-traceability", "cms-change-save", "cart-purchase-options", "parcel-selection-state", "pds-pscore-group-identity"];
+export const selectedProblemSolvingSlugs = ["mes-material-idempotency", "mes-work-order-lock", "mes-lot-traceability", "cms-change-save", "payco-conversion-compensation", "parcel-selection-state", "pds-pscore-group-identity"];

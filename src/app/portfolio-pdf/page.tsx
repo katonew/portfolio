@@ -76,12 +76,12 @@ const highlights = [
     evidence: "화면 JS의 저장 차단·재조회 경로 확인."
   },
   {
-    slug: "cart-purchase-options",
-    category: "DATA / CART",
-    title: "구매 조건 조합으로 장바구니 중복 판별",
-    problem: "같은 상품도 선택 옵션에 따라 다른 구매 항목.",
-    decision: "구매자 유형·사용자·데이터·옵션 조합으로 서버에서 중복을 판별했습니다.",
-    evidence: "중복은 HTTP 409, 성공 후 Vue 상태 재조회."
+    slug: "payco-conversion-compensation",
+    category: "POINT / PAYCO",
+    title: "PAYCO 적립 후 저장 실패 처리",
+    problem: "외부 적립 성공 후 내부 저장이 실패하면 포인트 불일치.",
+    decision: "PAYCO 적립을 취소하고, 취소도 실패하면 담당자에게 메일을 보냈습니다.",
+    evidence: "Controller의 저장 예외·취소·메일 발송 경로 확인."
   },
   {
     slug: "parcel-selection-state",
@@ -404,7 +404,7 @@ export default function PortfolioPdfPage() {
         </section>
         <section className={styles.projectDetails} aria-label="주문 처리 단계별 설명">
           <dl className={styles.dataDetails}>
-            <div><dt>수집</dt><dd>제휴 사이트가 보낸 주문을 Spring Controller에서 수신합니다.</dd></div>
+            <div><dt>수집</dt><dd>제휴 사이트가 보낸 방문·주문·리뷰를 각각의 API로 수신합니다.</dd></div>
             <div><dt>인증</dt><dd>사이트 키와 발신 IP 조합으로 등록된 제휴사를 확인합니다.</dd></div>
             <div><dt>표준화·분류</dt><dd>지역·결제수단 등을 표준화하고, 상품명으로 분류 API를 호출합니다.</dd></div>
             <div><dt>저장·조회</dt><dd>주문과 분류값을 저장하고, 제휴 사이트와 사이트 식별자로 조회합니다.</dd></div>

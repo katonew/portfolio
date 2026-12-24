@@ -39,9 +39,11 @@ export function Header() {
           Kwon Taehyung
         </Link>
         <nav className="nav" aria-label="Primary navigation">
-          <Link href="/projects/">Projects</Link>
-          <Link href="/resume/">Resume</Link>
-          <Link href="/#contact">연락처</Link>
+          <div className="nav-links">
+            <Link href="/projects/">Projects</Link>
+            <Link href="/resume/">Resume</Link>
+            <Link href="/#contact">연락처</Link>
+          </div>
           <PrintButton hideOnResume />
         </nav>
       </div>
