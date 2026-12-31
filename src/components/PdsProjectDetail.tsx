@@ -9,7 +9,7 @@ export function PdsProjectDetail({ project }: { project: Project }) {
       <div className="container">
         <Link className="back-link" href="/projects/">프로젝트 목록으로 돌아가기</Link>
         <header className="cms-project-hero">
-          <p className="eyebrow">한국오츠카제약 · PDS</p>
+          <p className="eyebrow">제약사 · 영업 관리</p>
           <h1>{project.title}</h1>
           <p className="cms-hero-description">{project.oneLine}</p>
         </header>

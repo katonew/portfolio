@@ -1,6 +1,6 @@
 # Java/Spring Developer Portfolio
 
-SI 4년차 Java/Spring 개발자 경력기술서 기반 개인 포트폴리오 사이트입니다.
+Java/Spring 기반 업무 시스템을 개발해 온 웹 개발자의 개인 포트폴리오입니다. 약 2년 11개월의 개발 경력과 주요 프로젝트, 문제 해결 사례를 정리했습니다.
 
 Mini MES를 최우선 대표 프로젝트로 소개합니다. Side Project / Independent Design & Implementation으로 회사 경력과 분리하며, CMS는 기업 업무 시스템 경험의 대표 프로젝트로 유지합니다.
 
@@ -98,4 +98,4 @@ Vercel에서 이 `portfolio` 폴더를 프로젝트 루트로 지정하면 됩�
 
 `.github/workflows/pages.yml`은 `main`에 푸시할 때 `npm run build`가 성공하는지만 확인합니다. GitHub Pages로 배포하지 않습니다.
 
-민감정보, 고객사명, 내부 URL, DB/API Key는 포함하지 않았습니다.
+재직 회사명, 고객사명, 내부 시스템명 및 외부 연동 서비스명은 일반화했으며, 내부 URL과 계정 정보, API 키, DB 접속 정보는 포함하지 않았습니다.

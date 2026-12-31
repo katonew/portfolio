@@ -62,7 +62,7 @@ export const profile = {
   ],
   subheadline:
     "Oracle·MySQL·MSSQL 기반 업무 데이터 처리와 외부 API 연동을 담당했습니다.",
-  years: "4년차",
+  years: "약 2년 11개월",
   role: "Backend / Web Developer",
   coreStack: "Java / Spring",
   databases: "Oracle · MySQL · MSSQL",
@@ -391,7 +391,7 @@ export const projects: Project[] = [
       "Datatable 기반 원격 페이징 API 구성",
       "목록 조회와 동일한 검색조건을 사용하는 Excel 다운로드 기능 구현",
       "외부 포인트 API 암복호화 요청/응답 처리",
-      "PAYCO 적립 후 내부 저장 실패 시 적립 취소와 담당자 메일 발송 처리"
+      "외부 포인트 적립 후 내부 저장 실패 시 적립 취소 요청 및 취소 실패 시 담당자 메일 발송"
     ],
     difficulties: [
       "목록 조회와 Excel 다운로드 API가 분리되어 검색조건이 어긋날 수 있었습니다.",
@@ -482,9 +482,9 @@ export const projects: Project[] = [
     slug: "pds-sales-management",
     title: "제약 영업관리 시스템 개발 및 유지보수",
     period: null,
-    domain: "한국오츠카제약 PDS / 영업 활동 / CRM",
+    domain: "제약사 / 영업 활동 / CRM",
     oneLine: "ASP Classic 기반 영업 대시보드를 신규 개발해 CALL 실적·고객 Coverage 조회와 차트 갱신을 연결했습니다.",
-    summary: "한국오츠카제약 PDS는 영업 담당자(MR)의 고객·CALL 활동·일정을 관리하는 업무 시스템입니다. 기존 메인 화면에 영업 대시보드를 새로 연결하고, CRM 수정 조건과 그룹별 점수 처리·고객 등급 표시·엑셀 출력을 유지보수했습니다.",
+    summary: "제약사 영업 담당자(MR)의 고객·CALL 활동·일정을 관리하는 업무 시스템입니다. 기존 메인 화면에 영업 대시보드를 새로 연결하고, CRM 수정 조건과 그룹별 점수 처리·고객 등급 표시·엑셀 출력을 유지보수했습니다.",
     decisionPoints: [
       "CALL 실적은 일정·고객별 활동·담당자·조직 데이터를 JOIN하고, CTE에서 일정별 활동을 묶은 뒤 일자별 COUNT·SUM으로 집계했습니다. 본부 평균은 소속 MR 수를 조회해 계산했습니다.",
       "고객 Coverage는 담당 고객 수와 CALL 활동이 있는 고객 수를 각각 COUNT DISTINCT로 조회해 비율을 계산했습니다. 본부·팀·MR·병원 조건을 분모·분자에 반영하고 고객 Coverage의 활동 기간은 월 단위로 처리했습니다.",
@@ -564,7 +564,7 @@ export const projects: Project[] = [
     ],
     difficulties: [],
     verification: [
-      "기존 경력 기록에서 이전 환경과 빌드·배포 구성 범위를 확인했습니다. 실제 파이프라인 로그·운영 가동 결과는 이번 작업에서 확인하지 않았습니다."
+      "기존 경력 기록을 바탕으로 이전 환경과 빌드·배포 구성을 정리했습니다. 포트폴리오 작성 시 실제 파이프라인 로그와 운영 결과는 별도로 확인하지 않았습니다."
     ],
     result: [
       "기존 프로젝트를 신규 서버 환경으로 이전하고 자동 빌드·배포 흐름을 구성했습니다."
@@ -603,7 +603,7 @@ export const selectedProjectSummaries = {
   "enterprise-cms-erp": {
     category: "BUSINESS SYSTEM",
     title: "CMS / ERP 관리자 시스템",
-    description: "영화 계약·매출·비용·정산 데이터를 관리하는 사내 업무 시스템",
+    description: "콘텐츠 계약·매출·비용·정산 데이터를 관리하는 사내 업무 시스템",
     statement: ["계약·매출·비용·정산의", "조회·편집·저장을 다뤘습니다."],
     evidence: {
       kind: "flow" as const,
@@ -623,7 +623,7 @@ export const selectedProjectSummaries = {
     stack: ["Spring Boot", "JPA", "MySQL", "Vue"]
   },
   "pds-sales-management": {
-    category: "한국오츠카제약 · PDS",
+    category: "제약사 · 영업 관리",
     title: "제약 영업관리 시스템",
     description: "CALL 실적·고객 Coverage 집계, 본부·팀·MR별 조회, 비동기 차트 갱신 및 기존 업무 규칙 개선",
     statement: ["영업 대시보드를 신규 개발하고,", "실적 집계와 기존 CRM 업무 로직을 개선했습니다."],
@@ -689,20 +689,20 @@ export const careerTimeline: TimelineItem[] = [
         id: "otsuka-maintenance",
         slug: "pds-sales-management",
         title: "제약 영업관리 시스템 개발 및 유지보수",
-        description: "한국오츠카제약 PDS의 영업 대시보드(CALL 실적·고객 Coverage)를 신규 개발하고, PRO CALL 수정 조건·P-Score 복수 그룹·TES 표시 및 엑셀 출력을 개선했습니다.",
+        description: "제약사 영업 관리 시스템에서 영업 활동 실적과 고객 커버리지를 보여 주는 대시보드를 신규 개발하고, 영업 활동 수정 조건, 복수 그룹 처리, 화면 표시 및 엑셀 출력 기능을 개선했습니다.",
         stack: ["ASP Classic", "JavaScript", "AJAX", "SQL"]
       },
       {
         id: "otsuka-pro-system",
         slug: null,
-        title: "한국오츠카제약 PRO System",
-        description: "Spring Legacy 기반 PRO System에서 영업 일정·지출·성과 관련 내부 페이지를 유지보수했습니다.",
+        title: "제약사 영업 지원 시스템",
+        description: "Spring Legacy 기반 영업 지원 시스템에서 일정·지출·성과 관련 내부 페이지를 유지보수했습니다.",
         stack: ["Spring Legacy"]
       },
       {
         id: "konkuk-orders",
         slug: null,
-        title: "건국유업 주문 시스템 유지보수",
+        title: "유제품 제조사 주문 시스템 유지보수",
         description: "PHP CodeIgniter 기반 기존 주문 시스템의 기능 유지보수와 운영 대응을 수행했습니다.",
         stack: ["PHP", "CodeIgniter"]
       },
@@ -732,14 +732,14 @@ export const careerTimeline: TimelineItem[] = [
       {
         id: "newworker",
         slug: null,
-        title: "인크루트 뉴워커",
+        title: "근무자용 모바일 앱",
         description: "일당직 근무자 앱에서 사용하는 API 개발과 기존 관리자 페이지 유지보수를 수행했습니다.",
         stack: ["Spring Boot", "MSSQL"]
       },
       {
         id: "motrex-erp",
         slug: null,
-        title: "모트렉스 ERP",
+        title: "자동차 부품 제조사 ERP",
         description: "자동차 부품 주문·출고·재고를 관리하는 웹 기능을 개발했습니다.",
         stack: ["JSP", "Spring Legacy", "MSSQL"]
       },
@@ -755,13 +755,13 @@ export const careerTimeline: TimelineItem[] = [
 ];
 
 export const sanitizedNotice = [
-  "회사명, 고객사명, 내부 시스템명, 내부 URL, 계정정보, API Key, DB 접속정보는 제외했습니다.",
+  "재직 회사명, 고객사명, 내부 시스템명 및 외부 연동 서비스명을 일반화했습니다. 내부 URL, 계정 정보, API 키, DB 접속 정보는 공개하지 않습니다.",
   "프로젝트명은 실제 명칭 대신 업무 도메인 기준으로 재구성했습니다.",
   "기술적 판단 사례는 실제 담당 업무와 기존에 기록된 처리 흐름을 기준으로 정리했습니다."
 ];
 
 export const experienceSummary = [
-  { value: "4년차", description: "Java / Spring" },
+  { value: "약 2년 11개월", description: "개발 경력" },
   { value: "신규 + 레거시", description: "개발 / 유지보수" },
   { value: "업무 데이터", description: "Oracle · MySQL · MSSQL" },
   { value: "App → Server", description: "개발부터 운영·배포까지" }

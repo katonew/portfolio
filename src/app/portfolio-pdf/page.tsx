@@ -77,10 +77,10 @@ const highlights = [
   },
   {
     slug: "payco-conversion-compensation",
-    category: "POINT / PAYCO",
-    title: "PAYCO 적립 후 저장 실패 처리",
+    category: "POINT / 외부 연동",
+    title: "외부 포인트 적립 후 내부 저장 실패 대응",
     problem: "외부 적립 성공 후 내부 저장이 실패하면 포인트 불일치.",
-    decision: "PAYCO 적립을 취소하고, 취소도 실패하면 담당자에게 메일을 보냈습니다.",
+    decision: "내부 저장 실패 시 원거래 정보로 적립 취소를 요청하고, 취소 실패 시 담당자에게 메일을 발송했습니다.",
     evidence: "Controller의 저장 예외·취소·메일 발송 경로 확인."
   },
   {
@@ -213,7 +213,7 @@ export default function PortfolioPdfPage() {
         </dl>
       </Sheet>
 
-      <Sheet number={2} label="PROFILE / EXPERIENCE" title={`${profile.name} · ${profile.years} 웹개발자`}
+      <Sheet number={2} label="PROFILE / EXPERIENCE" title={`${profile.name} · 웹개발자 · 개발 경력 ${profile.years}`}
         summary="Java/Spring 기반 업무 시스템의 신규 기능을 개발하고, 레거시 유지보수와 운영·배포를 담당했습니다.">
         <div className={styles.columns}>
           {profile.heroExperiences.map(({ title, description }) => <div key={title}><h3>{title}</h3><p>{description}</p></div>)}
