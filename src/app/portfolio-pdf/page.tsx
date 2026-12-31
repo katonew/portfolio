@@ -213,7 +213,7 @@ export default function PortfolioPdfPage() {
         </dl>
       </Sheet>
 
-      <Sheet number={2} label="PROFILE / EXPERIENCE" title={`${profile.name} · 웹개발자 · 개발 경력 ${profile.years}`}
+      <Sheet number={2} label="PROFILE / EXPERIENCE" title={`${profile.name} · ${profile.years} 웹개발자`}
         summary="Java/Spring 기반 업무 시스템의 신규 기능을 개발하고, 레거시 유지보수와 운영·배포를 담당했습니다.">
         <div className={styles.columns}>
           {profile.heroExperiences.map(({ title, description }) => <div key={title}><h3>{title}</h3><p>{description}</p></div>)}

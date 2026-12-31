@@ -27,7 +27,7 @@ export default function ResumePage() {
       <div className={styles.document}>
         <header className={`${styles.profile} resume-profile`}>
           <div className={styles.identity}>
-            <p className={styles.meta}>Resume · 웹 개발자 · 개발 경력 {profile.years}</p>
+            <p className={styles.meta}>Resume · {profile.years} 웹 개발자</p>
             <h1>{profile.name}</h1>
             <p className={styles.role}>{profile.role}</p>
             <p>{profile.subheadline}</p>

@@ -48,4 +48,4 @@ Project를 하나의 Problem Solving으로 축소하지 않는다. 실무 기능
 
 새 Project는 업무 범위와 담당 근거부터 추가한다. Problem Solving은 특정 문제·판단·검증이 있을 때만 연결한다. Demo는 설명을 줄이고 기능을 증명할 때만 만든다. AI 기록에는 실제 사용한 도구와 개발자 결정만 남긴다.
 
-Home Hero의 `권태형 · 웹 개발자 · 개발 경력 약 2년 11개월`와 `신규 개발 · 레거시 유지보수 / 운영 · 배포` 방향을 유지한다. Selected Work는 Project 소개, 문제 해결 영역은 상세로 이동하는 Preview로 사용한다.
+Home Hero의 `권태형 · 3년차 웹 개발자`와 `신규 개발 · 레거시 유지보수 / 운영 · 배포` 방향을 유지한다. Selected Work는 Project 소개, 문제 해결 영역은 상세로 이동하는 Preview로 사용한다.

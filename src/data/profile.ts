@@ -62,7 +62,7 @@ export const profile = {
   ],
   subheadline:
     "Oracle·MySQL·MSSQL 기반 업무 데이터 처리와 외부 API 연동을 담당했습니다.",
-  years: "약 2년 11개월",
+  years: "3년차",
   role: "Backend / Web Developer",
   coreStack: "Java / Spring",
   databases: "Oracle · MySQL · MSSQL",
@@ -761,7 +761,7 @@ export const sanitizedNotice = [
 ];
 
 export const experienceSummary = [
-  { value: "약 2년 11개월", description: "개발 경력" },
+  { value: "3년차", description: "개발 경력" },
   { value: "신규 + 레거시", description: "개발 / 유지보수" },
   { value: "업무 데이터", description: "Oracle · MySQL · MSSQL" },
   { value: "App → Server", description: "개발부터 운영·배포까지" }

@@ -49,7 +49,7 @@ export default function Home() {
         <section className="document-section intro-section">
           <div className="container hero-layout">
             <div className="hero-copy-block">
-              <p className="eyebrow">{profile.name} · 웹 개발자 · 개발 경력 {profile.years}</p>
+              <p className="eyebrow">{profile.name} · {profile.years} 웹 개발자</p>
               <h1>{profile.heroHeadline.map((line) => <span key={line}>{line}</span>)}</h1>
               <dl className="hero-experiences">
                 {profile.heroExperiences.map((item) => (

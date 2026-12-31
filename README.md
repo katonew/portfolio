@@ -1,6 +1,6 @@
 # Java/Spring Developer Portfolio
 
-Java/Spring 기반 업무 시스템을 개발해 온 웹 개발자의 개인 포트폴리오입니다. 약 2년 11개월의 개발 경력과 주요 프로젝트, 문제 해결 사례를 정리했습니다.
+Java/Spring 기반 업무 시스템을 개발해 온 3년차 웹 개발자의 개인 포트폴리오입니다. 주요 프로젝트와 문제 해결 사례를 정리했습니다.
 
 Mini MES를 최우선 대표 프로젝트로 소개합니다. Side Project / Independent Design & Implementation으로 회사 경력과 분리하며, CMS는 기업 업무 시스템 경험의 대표 프로젝트로 유지합니다.
 
